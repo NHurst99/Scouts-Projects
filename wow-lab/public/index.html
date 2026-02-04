@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WOW Lab — Scout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="title">
+      <div class="badge">WOW</div>
+      <div>
+        <h1>WOW Lab</h1>
+        <p class="sub">An interactive little “alive” demo built locally.</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="btn-seed">Seed</button>
+      <button id="btn-clear">Clear</button>
+      <button id="btn-pause">Pause</button>
+      <button id="btn-mic">Mic: Off</button>
+      <label class="toggle">
+        <input type="checkbox" id="chk-trails" checked />
+        <span>Trails</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="chk-labels" />
+        <span>Labels</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="c"></canvas>
+    <section class="panel">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>Click</b> to spawn a “creature” at your cursor.</li>
+        <li><b>Drag</b> to paint a stream of creatures.</li>
+        <li>Creatures flock, avoid, and “eat” energy dots.</li>
+        <li>Turn on <b>Mic</b> to let sound inject energy into the world.</li>
+      </ul>
+
+      <h2>What you’re seeing</h2>
+      <p>
+        This is a tiny simulation: boids-like steering + a simple energy economy.
+        It’s intentionally lightweight (single HTML+JS) so it runs instantly.
+      </p>
+
+      <div class="stats" id="stats"></div>
+
+      <footer>
+        <span>Built by Scout, running on your machine.</span>
+        <span class="dim">Tip: hit Seed a few times.</span>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
